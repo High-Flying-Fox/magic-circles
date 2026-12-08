@@ -1,0 +1,18 @@
+{
+"projects":[
+    [
+        "water fountain",
+        {
+            "primmary":["ame", "eiu", "diau", "de", "yur", "ti", "eiu", "aiep"],
+            "secondary":["ame", "eiu", "diau", "teo"]
+        }
+    ],
+    [
+        "heater",
+        {
+        "primmary":["ame", "jiek", "teo", "yeaf"],
+        "secondary":[]
+        }
+    ]
+]
+}

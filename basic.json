@@ -1,0 +1,88 @@
+{"componds":[
+    {"name":"ame",
+    "debug":"i",
+    "size":{"x":32,"y":32},
+    "objects":[
+    {"shape":"elipse", "position":{"x":0,"y":0}, "size":{"x":24,"y":24}}
+    ]},
+    {"name":"eiu",
+    "debug":"the",
+    "size":{"x":32,"y":22},
+    "objects":[
+    {"shape":"triangle", "position":{"one":{"x":-8,"y":7},"two":{"x":8,"y":7},"three":{"x":0,"y":-7}}}
+    ]},
+    {"name":"diau",
+    "debug":"water",
+    "size":{"x":32,"y":20},
+    "objects":[
+    {"shape":"arc", "position":{"x":0,"y":6}, "size":{"x":24,"y":24}, "rotation":{"angle":-180, "change":180}},
+    {"shape":"line","position":{"one":{"x":-12,"y":6},"two":{"x":12,"y":6}}},
+    {"shape":"line","position":{"one":{"x":0,"y":6},"two":{"x":0,"y":-6}}}
+    ]},
+    {"name":"de",
+    "debug":"pull",
+    "size":{"x":32,"y":24},
+    "objects":[
+    {"shape":"rectangle", "position":{"x":0,"y":0}, "size":{"x":16,"y":16}}
+    ]},
+    {"name":"yur",
+    "debug":"out",
+    "size":{"x":32,"y":24},
+    "objects":[
+    {"shape":"line","position":{"one":{"x":-10,"y":8},"two":{"x":10,"y":8}}},
+    {"shape":"line","position":{"one":{"x":0,"y":2},"two":{"x":-8,"y":-8}}},
+    {"shape":"line","position":{"one":{"x":0,"y":2},"two":{"x":8,"y":-8}}}
+    ]},
+    {"name":"ti",
+    "debug":"of",
+    "size":{"x":32,"y":20},
+    "objects":[
+    {"shape":"arc", "position":{"x":0,"y":-5}, "size":{"x":24,"y":24}, "rotation":{"angle":0, "change":180}},
+    {"shape":"point", "position":{"x":0,"y":-2}}
+    ]},
+    {"name":"aiep",
+    "debug":"air",
+    "size":{"x":32,"y":32},
+    "objects":[
+    {"shape":"line","position":{"one":{"x":-12,"y":2},"two":{"x":12,"y":2}}},
+    {"shape":"line","position":{"one":{"x":0,"y":12},"two":{"x":0,"y":-12}}},
+    {"shape":"point", "position":{"x":-8,"y":-8}},
+    {"shape":"point", "position":{"x":8,"y":-8}}
+    ]},
+    {"name":"teo",
+    "debug":"expel",
+    "size":{"x":32,"y":32},
+    "objects":[
+    {"shape":"line","position":{"one":{"x":0,"y":12},"two":{"x":12,"y":0}}},
+    {"shape":"line","position":{"one":{"x":0,"y":12},"two":{"x":-12,"y":0}}},
+    {"shape":"elipse", "position":{"x":0,"y":-4}, "size":{"x":12,"y":12}}
+    ]},
+    {"name":"jiek",
+    "debug":"heat",
+    "size":{"x":32,"y":32},
+    "objects":[
+    {"shape":"line","position":{"one":{"x":-12,"y":2},"two":{"x":12,"y":2}}},
+    {"shape":"line","position":{"one":{"x":0,"y":0},"two":{"x":0,"y":-12}}},
+    {"shape":"point", "position":{"x":-8,"y":-8}},
+    {"shape":"point", "position":{"x":8,"y":-8}},
+    {"shape":"arc", "position":{"x":0,"y":3}, "size":{"x":24,"y":12}, "rotation":{"angle":0, "change":180}}
+    ]},
+    {"name":"yeaf",
+    "debug":"am",
+    "size":{"x":32,"y":32},
+    "objects":[
+    {"shape":"line","position":{"one":{"x":8,"y":12},"two":{"x":8,"y":-12}}},
+    {"shape":"line","position":{"one":{"x":-8,"y":12},"two":{"x":-8,"y":-12}}},
+    {"shape":"point", "position":{"x":0,"y":-8}},
+    {"shape":"point", "position":{"x":0,"y":8}}
+    ]}
+],"macros":[
+    {"name":"yur teiu",
+    "debug":"out of the",
+    "size":{"x":48,"y":32},
+    "componds":[
+        {"name":"yur", "size":{"x":0.5,"y":1},"position":{"x":-12,"y":0}},
+        {"name":"ti", "size":{"x":0.5,"y":0.5},"position":{"x":12,"y":-8}},
+        {"name":"eiu", "size":{"x":0.5,"y":0.5},"position":{"x":12,"y":8}}
+    ]}
+]}
